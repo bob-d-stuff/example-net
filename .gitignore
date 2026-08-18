@@ -1,0 +1,9 @@
+vendor/*
+pub/media/*
+pub/static/*
+generated/*
+*.sample
+*.htaccess
+app/etc/env.php
+.user.ini
+var/*
