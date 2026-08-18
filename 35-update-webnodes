@@ -1,0 +1,5 @@
+#!/bin/bash
+
+set -e
+
+/opt/jrc/bin/cluster exec --role web -- sudo /mnt/jrc-comms/hooks/boot.d/93-sync-www-data-on-boot
